@@ -24,6 +24,14 @@
   <a href="https://huggingface.co/AXGLYNNE-AI"><img src="https://img.shields.io/badge/Hugging%20Face-AXGLYNNE--AI-FFD21E.svg" alt="Hugging Face" /></a>
 </p>
 
+<p align="center">
+  <img src="./assets/demo.gif" alt="glynne-ai-offline terminal demo" width="760" />
+</p>
+
+<p align="center">
+  <strong>30-Second Quickstart:</strong> <code>pipx install glynne-ai-offline &amp;&amp; glynne-ai</code> &nbsp;·&nbsp; If you love private local AI, please <strong>⭐ Star this repo!</strong>
+</p>
+
 ---
 
 ## Why `glynne-ai-offline`?
